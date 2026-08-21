@@ -35,4 +35,11 @@ Após a instalação, o sistema foi atualizado para garantir que os pacotes inst
 sudo apt update
 sudo apt upgrade
 
-Após a conclusão da instalação e das atualizações, o servidor ficou disponível para iniciar as configurações de rede e dos serviços. Agora ja estaria disponivel para uso então cabe ao administrador saber direcionar a melhor forma de uso desse servidor.
+Após a conclusão da instalação e das atualizações, o servidor ficou disponível para iniciar as configurações de rede e dos serviços. Agora ja estaria disponivel para uso então cabe ao administrador saber direcionar a melhor forma de uso desse servidor. Abaixo temos uma imagem da instalaçao do servidor: 
+
+![alt text](debianterminal-1.png)
+
+SISTEMA OPERACIONAL: Debian GNU/linux;
+VERSÃO : 13.
+
+Também podemos ver o partcionamento do disco com o comando lsblk.
