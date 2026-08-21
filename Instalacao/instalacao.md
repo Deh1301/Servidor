@@ -7,11 +7,11 @@ O servidor foi configurado utilizando o Debian GNU/Linux, instalado em um comput
 A instalação foi realizada de forma minimalista, sem ambiente gráfico, mantendo apenas os componentes necessários para administração e execução dos serviços. O intuito de não ter ambiente gráfico foi extrair o maximo dos componentes, ja que o uso de uma interface exigiria mais do hardware de forma desnecessária.
 
 ## Hardware utilizado
-Processador: Intel Celeron J1800
-Memória RAM: 4 GB
-Armazenamento: 320 GB
-Sistema: Debian GNU/Linux
-Arquitetura: x86_64
+- **Processador:** Intel Celeron J1800
+- **Memória RAM:** 4 GB
+- **Armazenamento:** 320 GB
+- **Sistema:** Debian GNU/Linux
+- **Arquitetura:** x86_64
 
 ## Objetivo do servidor
 
@@ -24,7 +24,6 @@ Acesso remoto através de SSH
 Gerenciamento de usuários e permissões
 Prática de administração de sistemas Linux
 Configuração e gerenciamento de serviços de rede
-2. Instalação do Debian
 
 *O Debian foi instalado utilizando uma mídia USB inicializável*.
 
